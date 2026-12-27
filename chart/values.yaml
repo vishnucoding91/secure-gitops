@@ -1,4 +1,4 @@
 replicas: 2
 image:
-  repository: ghcr.io/GITHUB_USER/secure-gitops
-  tag: "latest"
+  repository: ghcr.io/vishnucoding91/secure-gitops
+  tag: "9aecb83783891d74f878c348d917e40d70743e87"
