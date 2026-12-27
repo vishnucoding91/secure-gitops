@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/GITHUB_USER/secure-gitops.git
+    repoURL: https://github.com/vishnucoding91/secure-gitops.git
     targetRevision: main
     path: chart
   destination:
