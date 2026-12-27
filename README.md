@@ -31,4 +31,8 @@ kubectl -n demo run bad --image=nginx   # should be rejected
 If the wait command says the CRD is not found, run it again after a few seconds.
 
 ## Next
-Prometheus and Grafana, then Terraform for EKS or AKS.
+Alerts, then Terraform for EKS or AKS.
+## results
+![grafana dashboard](grafana.png)
+![gatekeeper blocking a root container]
+(gatekeeper.png)
