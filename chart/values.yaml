@@ -1,0 +1,4 @@
+replicas: 2
+image:
+  repository: ghcr.io/GITHUB_USER/secure-gitops
+  tag: "latest"
